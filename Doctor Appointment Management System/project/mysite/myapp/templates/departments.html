@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-KyZXEAg3QhqLMpG8r+8fhAXLRk2vvoC2f3B09zVXn8CA5QIVfZOJ3BCsw2P0p/We" crossorigin="anonymous">
+
+    <title>MEDICO.KLU</title>
+  {% load static %}
+  </head>
+
+
+  {% load static %}
+  <body background="" style="background-size: cover;background-repeat: no-repeat;background-attachment: fixed;">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-U1DAWAznBHeqEIlVSCgzq+c9gqGAJn5c/t99JyeKa9xxaYpSvHU5awsuZVVFIhvj" crossorigin="anonymous"></script>
+
+    <br><br>
+
+    <div class="card" style="text-align: center;">
+      <div class="card-body">
+         <h3>OUR DEPARTMENT</h3>
+      </div>
+    </div>
+
+	<br><br>
+    
+    <div align="center">
+    	 <h6>We have professional and very experienced doctors in all our departments.</h6>
+    	 <h6>Our department has highly qualified doctors teams and we provide best health center to patients.</h6>
+    </div>
+   
+  
+
+	<div class="row row-cols-1 row-cols-md-4 g-4" style="margin: 30px;">
+      <div class="col">
+        <div class="card">
+          <img src="{% static 'myapp/neurology.png' %}" class="card-img-top" alt="...">
+          <div class="card-body">
+          	<h5 class="card-title" style="text-align:center;">Neurology</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img src="{% static 'myapp/dental.jpg' %}" class="card-img-top" alt="...">
+          <div class="card-body">
+          	<h5 class="card-title" style="text-align:center;">Dental</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img src="{% static 'myapp/ophthalmology1.png' %}" class="card-img-top" alt="...">
+          <div class="card-body">
+          	<h5 class="card-title" style="text-align:center;">Ophthalmology</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img src="{% static 'myapp/cardiology.png' %}" class="card-img-top" alt="...">
+          <div class="card-body">
+          	<h5 class="card-title" style="text-align:center;">Cardiology</h5>
+          </div>
+        </div>
+      </div>
+    </div>   
+
+  </body>
+</html>
